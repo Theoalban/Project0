@@ -1,7 +1,0 @@
-For the CS50 Web Project 0: Search, you need three pages:
-
-1-index.html → Google Search
-2-images.html → Google Image Search
-3-advanced.html → Google Advanced Search
-
-The key requirement is that your forms submit to Google's search URLs.
